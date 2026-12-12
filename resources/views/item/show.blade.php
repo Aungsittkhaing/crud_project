@@ -13,30 +13,30 @@
     <div class="container mx-auto py-12">
         <div class="container mx-auto max-w-3xl">
             <div class="w-full max-w-md mx-auto bg-white shadow-lg rounded-lg p-8">
-                <div class="max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800">
+                <div class="max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow">
                     <div class="mb-5">
                         <h1 class="text-center text-white text-2xl">Item Detail</h1>
                     </div>
-                    <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">
+                    <p class="mb-3 font-normal text-gray-700">
                         Item Name = {{ $item->name }}
                     </p>
-                    <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">
+                    <p class="mb-3 font-normal text-gray-700">
                         Item Price = {{ $item->price }}
                     </p>
-                    <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">
+                    <p class="mb-3 font-normal text-gray-700">
                         Item Stock = {{ $item->stock }}
                     </p>
-                    <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">
+                    <p class="mb-3 font-normal text-gray-700">
                         Status = {{ $item->status }}
                     </p>
-                    <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">
+                    <p class="mb-3 font-normal text-gray-700">
                         Category = {{ $item->category->name }}
                     </p>
-                    <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">
+                    <p class="mb-3 font-normal text-gray-700">
                         Item Description = {{ $item->description }}
                     </p>
                     <a href="{{ route('item.index') }}"
-                        class="focus:outline-none text-white bg-red-400 hover:bg-red-500 focus:ring-4 focus:ring-red-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:focus:ring-red-900">
+                        class="focus:outline-none text-white bg-red-400 hover:bg-red-500 focus:ring-4 focus:ring-red-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2">
                         Back
                     </a>
                 </div>

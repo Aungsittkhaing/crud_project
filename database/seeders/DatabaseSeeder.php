@@ -13,7 +13,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        User::factory(5)->create();
+        User::factory(10)->create();
 
         // User::factory()->create([
         //     'name' => 'Test User',
@@ -22,7 +22,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             // CategorySeeder::class,
             // ItemSeeder::class,
-            PostSeeder::class,
+            // PostSeeder::class,
             CountrySeeder::class
         ]);
     }

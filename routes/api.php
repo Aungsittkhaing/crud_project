@@ -19,10 +19,12 @@ Route::get('item', function () {
 // Route::put('category/{id}', [CategoryApiController::class, 'update']);
 
 //category
-Route::get('category/search', [CategoryApiController::class, 'search']);
-Route::apiResource('category', CategoryApiController::class);
+Route::get('category/search', [CategoryApiController::class, 'search'])->middleware('auth:sanctum');
+Route::apiResource('category', CategoryApiController::class)->middleware('auth:sanctum');
 //item
-Route::get('item/search', [ItemApiController::class, 'search']);
-Route::apiResource('item', ItemApiController::class);
+Route::get('item/search', [ItemApiController::class, 'search'])->middleware('auth:sanctum');
+Route::apiResource('item', ItemApiController::class)->middleware('auth:sanctum');
 
 Route::post('login', [AuthController::class, 'login']);
+Route::post('register', [AuthController::class, 'register']);
+Route::post('logout', [AuthController::class, 'logout'])->middleware('auth:sanctum');

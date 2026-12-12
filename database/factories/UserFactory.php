@@ -25,7 +25,8 @@ class UserFactory extends Factory
     {
         return [
             'name' => fake()->name(),
-            'country_id' => 1,
+            'age' => fake()->numberBetween(1, 80),
+            'country_id' => fake()->numberBetween(1, 10),
             'email' => fake()->unique()->safeEmail(),
             'email_verified_at' => now(),
             'password' => static::$password ??= Hash::make('password'),

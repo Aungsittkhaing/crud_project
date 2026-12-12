@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Http\Requests\StoreCategoryRequest;
 use App\Http\Requests\UpdateCategoryRequest;
 use App\Models\Category;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\View;
 
 class CategoryController extends Controller
@@ -67,9 +68,14 @@ class CategoryController extends Controller
      */
     public function update(UpdateCategoryRequest $request, Category $category)
     {
-        $category->name = $request->name;
-        $category->description = $request->description;
-        $category->update();
+        // $category->name = $request->name;
+        // $category->description = $request->description;
+        // $category->update();
+        // return redirect()->route('category.index')->with('update', 'category is successfully updated');
+        DB::table('categories')->where('id', $category->id)->update([
+            'name' => $request->name,
+            'description' => $request->description
+        ]);
         return redirect()->route('category.index')->with('update', 'category is successfully updated');
     }
 
@@ -78,7 +84,9 @@ class CategoryController extends Controller
      */
     public function destroy(Category $category)
     {
-        $category->delete();
+        // $category->delete();
+        // return redirect()->route('category.index')->with('delete', 'category is successfully deleted');
+        DB::table('categories')->where('id', $category->id)->delete();
         return redirect()->route('category.index')->with('delete', 'category is successfully deleted');
     }
 }

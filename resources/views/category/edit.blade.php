@@ -23,7 +23,7 @@
                             @error('name')
                                 border-red-600
                             @enderror
-                            block w-full p-4 text-sm text-gray-900 border rounded-lg focus:ring-blue-500 focus:border-blue-500 dark:focus:ring-blue-500 dark:focus:border-blue-500"
+                            block w-full p-4 text-sm text-gray-900 border rounded-lg focus:ring-blue-500 focus:border-blue-500"
                             placeholder="Enter your name" />
                         @error('name')
                             <p class="text-red-600">{{ $message }}</p>
@@ -37,14 +37,14 @@
                             @error('description')
                                 border-red-600
                             @enderror
-                            block p-2.5 w-full text-sm text-gray-900 rounded-lg border focus:ring-blue-500 focus:border-blue-500 dark:focus:ring-blue-500 dark:focus:border-blue-500"
+                            block p-2.5 w-full text-sm text-gray-900 rounded-lg border focus:ring-blue-500 focus:border-blue-500"
                             placeholder="Write your thoughts here...">{{ old('description', $category->description) }}</textarea>
                         @error('description')
                             <p class="text-red-600">{{ $message }}</p>
                         @enderror
                     </div>
                     <button type="submit"
-                        class="text-white bg-gradient-to-r from-purple-500 via-purple-600 to-purple-700 hover:bg-gradient-to-br focus:ring-4 focus:outline-none focus:ring-purple-300 dark:focus:ring-purple-800 shadow-lg shadow-purple-500/50 dark:shadow-lg dark:shadow-purple-800/80 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">Update</button>
+                        class="text-white bg-gradient-to-r from-purple-500 via-purple-600 to-purple-700 hover:bg-gradient-to-br focus:ring-4 focus:outline-none focus:ring-purple-300 shadow-lg shadow-purple-500/50 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">Update</button>
                 </div>
             </form>
         </div>
